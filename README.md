@@ -12,7 +12,7 @@ This project displays adoptable pets (dog and cat) with images, descriptions, an
 4. [Screenshots](#-screenshots)  
 5. [Demo Link](#-demo-link)  
 6. [GitHub Repository](#-github-repository)  
-7. [LinkedIn](#-linkedin-post)  
+7. [LinkedIn](#-linkedin)  
 
 ---
 
@@ -48,7 +48,7 @@ The **AdoptMe page** is a beginner-friendly frontend project focusing on:
 ---
 
 ## 🌐 Demo Link  
-🔗 [Live Demo Here](your-demo-link)  
+🔗 [Live Demo Here](https://murtajiz-abbas.github.io/miniProject-2/)  
 
 ---
 
@@ -57,8 +57,8 @@ The **AdoptMe page** is a beginner-friendly frontend project focusing on:
 
 ---
 
-## 🔗 LinkedIn 
-📌 [Check My LinkedIn Profile](www.linkedin.com/in/murtajiz-abbas-bukhari-0114aa376)  
+## 🔗 LinkedIn  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/murtajiz-abbas-bukhari-0114aa376/) 
 
 ---
 
